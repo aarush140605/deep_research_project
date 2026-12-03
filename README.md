@@ -1,2 +1,6 @@
-# deep_research_project
-An AI-powered deep research assistant built using Python, OpenAI Agents SDK, and Gradio.
+---
+title: deep_research
+app_file: app.py
+sdk: gradio
+sdk_version: 6.14.0
+---
